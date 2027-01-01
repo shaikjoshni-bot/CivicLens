@@ -1,0 +1,14 @@
+﻿SOURCE: About NYC311 - How Service Requests Work
+PUBLISHER: NYC311
+URL: https://portal.311.nyc.gov/about-nyc-311/
+RETRIEVED: 2027-01-01
+
+A service request is submitted to NYC311 when a resident asks the City to provide a service or fix a problem.
+
+NYC311 sends submitted service requests to the agency responsible for resolving them. A service request number is provided so that the request can be tracked.
+
+The responsible agency works on the request. Depending on the request type, the agency may perform repairs, conduct an inspection, or take another appropriate action.
+
+NYC311 provides updates when the agency takes action.
+
+After the agency addresses the request, it closes the service request and provides information about how it was resolved.

@@ -4,7 +4,11 @@ import sqlite3
 
 DB_PATH = "data/curated/civiclens.db"
 
-APPROVED_TABLES = {"service_requests"}
+APPROVED_TABLES = {
+    "service_requests",
+    "borough_summary",
+    "complaint_summary"
+}
 MAX_ROWS = 1000
 SAFE_FUNCTIONS = {
     "count", "sum", "avg", "min", "max",

@@ -1,0 +1,71 @@
+{
+    "total_requests": 10000,
+    "borough_summary": [
+        {
+            "borough": "BROOKLYN",
+            "total_requests": 3089
+        },
+        {
+            "borough": "BRONX",
+            "total_requests": 2341
+        },
+        {
+            "borough": "QUEENS",
+            "total_requests": 2225
+        },
+        {
+            "borough": "MANHATTAN",
+            "total_requests": 1990
+        },
+        {
+            "borough": "STATEN ISLAND",
+            "total_requests": 346
+        },
+        {
+            "borough": "UNSPECIFIED",
+            "total_requests": 9
+        }
+    ],
+    "top_10_complaints": [
+        {
+            "complaint_type": "Illegal Parking",
+            "total_requests": 1431
+        },
+        {
+            "complaint_type": "Heat/Hot Water",
+            "total_requests": 1418
+        },
+        {
+            "complaint_type": "Noise - Residential",
+            "total_requests": 866
+        },
+        {
+            "complaint_type": "Blocked Driveway",
+            "total_requests": 452
+        },
+        {
+            "complaint_type": "Unsanitary Condition",
+            "total_requests": 441
+        },
+        {
+            "complaint_type": "Paint/Plaster",
+            "total_requests": 308
+        },
+        {
+            "complaint_type": "Plumbing",
+            "total_requests": 286
+        },
+        {
+            "complaint_type": "Water Leak",
+            "total_requests": 263
+        },
+        {
+            "complaint_type": "Abandoned Vehicle",
+            "total_requests": 247
+        },
+        {
+            "complaint_type": "Noise",
+            "total_requests": 229
+        }
+    ]
+}

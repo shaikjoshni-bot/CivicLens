@@ -1,0 +1,14 @@
+﻿SOURCE: NYC 311 Reporting - Service Requests
+PUBLISHER: NYC Department of Information Technology and Telecommunications
+URL: https://www.nyc.gov/site/311reporting/311-reports/service-requests.page
+RETRIEVED: 2027-01-01
+
+NYC 311 Reporting provides summaries of service requests submitted to City agencies.
+
+Reports include monthly and fiscal-year-to-date summaries. They can be grouped by the agency responding to a service request and by request type.
+
+Available geographic groupings include citywide, community board, City Council district, borough, and ZIP Code.
+
+The Top Service Requests report displays the leading service request types for the last completed month and the current fiscal year-to-date.
+
+The reporting pages also provide month-over-month service request information.

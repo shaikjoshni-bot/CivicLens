@@ -1,4 +1,4 @@
-
+﻿
 # CivicLens
 ### AI-Powered City Service Request Analytics & Knowledge Assistant
 
@@ -38,7 +38,7 @@ CivicLens combines Python, Pandas, SQLite, and Generative AI techniques to build
 
 ## 4. Dataset
 
-Source: NYC Open Data – 311 Service Requests
+Source: NYC Open Data ΓÇô 311 Service Requests
 
 https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2020-to-Present/erm2-nwe9
 
@@ -121,41 +121,41 @@ The current retriever uses basic keyword overlap rather than vector embeddings.
 
 ```text
 civiclens/
-│
-├── config/
-├── data/
-│   ├── raw/
-│   ├── processed/
-│   └── curated/
-│
-├── knowledge_base/
-├── notebooks/
-│
-├── src/
-│   ├── ingestion/
-│   ├── cleaning/
-│   ├── analytics/
-│   ├── database/
-│   ├── llm/
-│   ├── rag/
-│   └── app/
-│
-├── prompts/
-├── tests/
-├── logs/
-├── reports/
-├── charts/
-├── evidence/
-│
-├── docs/
-│   ├── architecture/
-│   ├── data_dictionary/
-│   └── decisions/
-│
-├── .env.example
-├── .gitignore
-├── requirements.txt
-└── README.md
+Γöé
+Γö£ΓöÇΓöÇ config/
+Γö£ΓöÇΓöÇ data/
+Γöé   Γö£ΓöÇΓöÇ raw/
+Γöé   Γö£ΓöÇΓöÇ processed/
+Γöé   ΓööΓöÇΓöÇ curated/
+Γöé
+Γö£ΓöÇΓöÇ knowledge_base/
+Γö£ΓöÇΓöÇ notebooks/
+Γöé
+Γö£ΓöÇΓöÇ src/
+Γöé   Γö£ΓöÇΓöÇ ingestion/
+Γöé   Γö£ΓöÇΓöÇ cleaning/
+Γöé   Γö£ΓöÇΓöÇ analytics/
+Γöé   Γö£ΓöÇΓöÇ database/
+Γöé   Γö£ΓöÇΓöÇ llm/
+Γöé   Γö£ΓöÇΓöÇ rag/
+Γöé   ΓööΓöÇΓöÇ app/
+Γöé
+Γö£ΓöÇΓöÇ prompts/
+Γö£ΓöÇΓöÇ tests/
+Γö£ΓöÇΓöÇ logs/
+Γö£ΓöÇΓöÇ reports/
+Γö£ΓöÇΓöÇ charts/
+Γö£ΓöÇΓöÇ evidence/
+Γöé
+Γö£ΓöÇΓöÇ docs/
+Γöé   Γö£ΓöÇΓöÇ architecture/
+Γöé   Γö£ΓöÇΓöÇ data_dictionary/
+Γöé   ΓööΓöÇΓöÇ decisions/
+Γöé
+Γö£ΓöÇΓöÇ .env.example
+Γö£ΓöÇΓöÇ .gitignore
+Γö£ΓöÇΓöÇ requirements.txt
+ΓööΓöÇΓöÇ README.md
 ```
 
 ## 8. Installation
@@ -273,4 +273,4 @@ Project type: Data Engineering and Generative AI Capstone
 
 ---
 
-**CivicLens – Turning Civic Service Data into Meaningful Insights.**
+**CivicLens ΓÇô Turning Civic Service Data into Meaningful Insights.**

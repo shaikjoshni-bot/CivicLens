@@ -1,0 +1,14 @@
+﻿SOURCE: 311 Service Requests from 2020 to Present
+PUBLISHER: NYC Open Data
+URL: https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2020-to-Present/erm2-nwe9/about_data
+RETRIEVED: 2027-01-01
+
+This dataset contains New York City 311 service requests that can be directed to specific agencies.
+
+Each row represents one service request. The dataset includes information such as complaint type, responding agency, and geographic location.
+
+The dataset contains 44 columns and is updated daily. Expected values for many fields may change over time, and the lists of expected values are not exhaustive.
+
+The dataset does not represent every 311 call or inquiry. It should therefore be interpreted as a dataset of directed service requests rather than a complete record of all interactions with NYC311.
+
+Examples of fields include Unique Key, Created Date, Closed Date, Agency, Agency Name, Problem, and Problem Detail.

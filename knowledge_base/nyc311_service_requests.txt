@@ -1,0 +1,12 @@
+﻿SOURCE: NYC311 - Service Requests
+PUBLISHER: NYC311
+URL: https://portal.311.nyc.gov/article/?kanumber=KA-03116
+RETRIEVED: 2027-01-01
+
+A service request is a request for the City of New York to provide assistance, perform an inspection, or address a problem.
+
+NYC311 accepts service requests for many types of issues, including potholes, apartment heating problems, and parking-related concerns.
+
+When a person provides an email address or phone number while submitting a request, they can receive status updates through those channels.
+
+A person can also subscribe to follow an existing service request through the Service Request Lookup feature.
