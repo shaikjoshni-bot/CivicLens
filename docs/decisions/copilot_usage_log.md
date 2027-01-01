@@ -1,15 +1,41 @@
-# GitHub Copilot Usage Log
 
-## Interaction 1 – Understanding CivicLens Architecture
+# CivicLens - AI and Copilot Usage Log
 
-**Task:** Understand how Python, Pandas, SQLite, and Generative AI work together.
+## Project
+CivicLens - AI-Powered City Service Request Analytics & Knowledge Assistant
 
-**Prompt:** Explain how Python, Pandas, SQLite, and Generative AI will work together in CivicLens. Explain each technology separately with simple examples. Do not generate the complete project.
+## Purpose
+This document records how AI assistance was used during project development.
 
-**Copilot Suggestion:** Explained the responsibilities of each technology, the analytics workflow, and the RAG knowledge assistant.
+## Usage Log
 
-**Decision:** Accepted the explanation for learning and architecture understanding.
+| No. | Development Area | AI Assistance |
+|---|---|---|
+| 1 | Project planning | Helped organize project phases and folder structure |
+| 2 | Data ingestion | Assisted with Python data retrieval workflow |
+| 3 | Data cleaning | Explained Pandas cleaning and transformation |
+| 4 | Database | Assisted with SQLite schema and read-only execution |
+| 5 | SQL assistant | Helped design SQL prompts and validation |
+| 6 | Analytics | Assisted with Pandas-based report generation |
+| 7 | GenAI insights | Helped construct prompts and numeric checks |
+| 8 | RAG | Explained document loading, chunking, and retrieval |
+| 9 | Testing | Assisted in writing and debugging pytest tests |
+| 10 | Documentation | Assisted in README and architecture documentation |
 
-**Verification:** Reviewed the examples and confirmed that the required Python libraries are installed.
+## Human Verification
 
-**Learning:** Python coordinates the workflow, Pandas analyzes data, SQLite stores records, and Generative AI explains verified results.
+- Commands were executed and checked locally.
+- Automated tests were executed locally.
+- SQL execution includes validation and human approval.
+- Generated insights require verification against source reports.
+- AI-generated suggestions were reviewed during development.
+
+## Responsible AI
+
+AI assistance was used as a development aid. It does not replace human review, testing, or verification.
+
+## Limitations
+
+- The live LLM provider is not configured.
+- Mocked tests do not establish live API connectivity.
+- AI-generated code and explanations require independent verification.

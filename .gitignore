@@ -1,5 +1,17 @@
-.venv/
+﻿.venv/
 venv/
 __pycache__/
 *.py[cod]
 .env
+
+# Local datasets and databases
+data/raw/
+data/processed/
+data/curated/
+*.db
+*.sqlite
+*.sqlite3
+
+# Python generated files
+.pytest_cache/
+.coverage

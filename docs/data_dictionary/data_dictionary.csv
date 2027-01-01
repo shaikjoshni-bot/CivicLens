@@ -1,0 +1,45 @@
+column_name,data_type,description
+unique_key,int64,Unique identifier for each service request
+created_date,str,Date and time when the complaint was created
+closed_date,str,Date and time when the complaint was closed
+agency,str,Code of the department handling the request
+agency_name,str,Full name of the responsible department
+complaint_type,str,Category of the reported complaint
+descriptor,str,Detailed description of the complaint
+descriptor_2,str,Description to be reviewed
+location_type,str,Description to be reviewed
+incident_zip,float64,ZIP code where the incident occurred
+incident_address,str,Description to be reviewed
+street_name,str,Description to be reviewed
+cross_street_1,str,Description to be reviewed
+cross_street_2,str,Description to be reviewed
+intersection_street_1,str,Description to be reviewed
+intersection_street_2,str,Description to be reviewed
+address_type,str,Description to be reviewed
+city,str,City associated with the complaint
+landmark,str,Description to be reviewed
+facility_type,float64,Description to be reviewed
+status,str,Current status of the service request
+due_date,str,Description to be reviewed
+resolution_description,str,Explanation of how the complaint was handled
+resolution_action_updated_date,str,Description to be reviewed
+community_board,str,Description to be reviewed
+council_district,float64,Description to be reviewed
+police_precinct,str,Description to be reviewed
+bbl,float64,Description to be reviewed
+borough,str,NYC borough where the incident occurred
+x_coordinate_state_plane,float64,Description to be reviewed
+y_coordinate_state_plane,float64,Description to be reviewed
+open_data_channel_type,str,Description to be reviewed
+park_facility_name,str,Description to be reviewed
+park_borough,str,Description to be reviewed
+vehicle_type,str,Description to be reviewed
+taxi_company_borough,str,Description to be reviewed
+taxi_pick_up_location,str,Description to be reviewed
+bridge_highway_name,str,Description to be reviewed
+bridge_highway_direction,str,Description to be reviewed
+road_ramp,str,Description to be reviewed
+bridge_highway_segment,str,Description to be reviewed
+latitude,float64,Geographic latitude of the incident
+longitude,float64,Geographic longitude of the incident
+location,str,Description to be reviewed

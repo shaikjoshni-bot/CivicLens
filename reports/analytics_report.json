@@ -1,0 +1,113 @@
+{
+    "basic_metrics": {
+        "total_requests": 10000,
+        "unique_complaint_types": 126,
+        "unique_boroughs": 6
+    },
+    "top_complaints": [
+        {
+            "complaint_type": "Illegal Parking",
+            "request_count": 1431
+        },
+        {
+            "complaint_type": "Heat/Hot Water",
+            "request_count": 1418
+        },
+        {
+            "complaint_type": "Noise - Residential",
+            "request_count": 866
+        },
+        {
+            "complaint_type": "Blocked Driveway",
+            "request_count": 452
+        },
+        {
+            "complaint_type": "Unsanitary Condition",
+            "request_count": 441
+        },
+        {
+            "complaint_type": "Paint/Plaster",
+            "request_count": 308
+        },
+        {
+            "complaint_type": "Plumbing",
+            "request_count": 286
+        },
+        {
+            "complaint_type": "Water Leak",
+            "request_count": 263
+        },
+        {
+            "complaint_type": "Abandoned Vehicle",
+            "request_count": 247
+        },
+        {
+            "complaint_type": "Noise",
+            "request_count": 229
+        }
+    ],
+    "borough_distribution": [
+        {
+            "borough": "BROOKLYN",
+            "request_count": 3089,
+            "percentage": 30.89
+        },
+        {
+            "borough": "BRONX",
+            "request_count": 2341,
+            "percentage": 23.41
+        },
+        {
+            "borough": "QUEENS",
+            "request_count": 2225,
+            "percentage": 22.25
+        },
+        {
+            "borough": "MANHATTAN",
+            "request_count": 1990,
+            "percentage": 19.9
+        },
+        {
+            "borough": "STATEN ISLAND",
+            "request_count": 346,
+            "percentage": 3.46
+        },
+        {
+            "borough": "UNSPECIFIED",
+            "request_count": 9,
+            "percentage": 0.09
+        }
+    ],
+    "monthly_trends": [
+        {
+            "month": "2026-12",
+            "request_count": 10000
+        }
+    ],
+    "status_distribution": [
+        {
+            "status": "IN PROGRESS",
+            "request_count": 5812
+        },
+        {
+            "status": "CLOSED",
+            "request_count": 3613
+        },
+        {
+            "status": "OPEN",
+            "request_count": 538
+        },
+        {
+            "status": "ASSIGNED",
+            "request_count": 35
+        },
+        {
+            "status": "UNSPECIFIED",
+            "request_count": 1
+        },
+        {
+            "status": "PENDING",
+            "request_count": 1
+        }
+    ]
+}

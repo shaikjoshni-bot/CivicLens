@@ -1,0 +1,65 @@
+
+CIVICLENS - CIVIC SERVICES KNOWLEDGE BASE
+
+1. STREETLIGHT COMPLAINTS
+
+Residents can report streetlight problems through the
+official municipal complaint channels.
+
+Useful information:
+- Location of the streetlight
+- Nearby landmark
+- Description of the issue
+- Date the problem was noticed
+
+2. GARBAGE COLLECTION
+
+Residents can report missed garbage collection
+or sanitation-related concerns through official
+municipal service channels.
+
+Useful information:
+- Exact location
+- Type of sanitation issue
+- Date observed
+- Additional description
+
+3. WATER SUPPLY
+
+Residents can report water supply interruptions
+and water-related civic problems through official
+municipal complaint channels.
+
+Useful information:
+- Affected location
+- Nature of the problem
+- Date and time observed
+- Additional details
+
+4. ROAD MAINTENANCE
+
+Residents can report damaged roads and potholes
+through official municipal complaint channels.
+
+Useful information:
+- Road location
+- Nearby landmark
+- Description of the damage
+- Date observed
+
+5. NOISE COMPLAINTS
+
+Residents can report noise-related concerns
+through the appropriate official civic channels.
+
+Useful information:
+- Location
+- Type of noise
+- Approximate time observed
+- Description of the concern
+
+NOTE:
+This is demonstration knowledge-base content.
+It is not an official municipal policy document.
+Verify current reporting channels and procedures
+with the relevant local authority.

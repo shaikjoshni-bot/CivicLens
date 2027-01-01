@@ -1,0 +1,12 @@
+{
+    "total_rows": 10000,
+    "total_columns": 44,
+    "duplicate_unique_keys": 0,
+    "missing_unique_keys": 0,
+    "missing_created_dates": 0,
+    "missing_complaint_types": 0,
+    "missing_boroughs": 0,
+    "required_columns_present": true,
+    "file_exists": true,
+    "invalid_created_dates": 0
+}
